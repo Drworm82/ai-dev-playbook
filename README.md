@@ -1,12 +1,12 @@
 # AI Dev Playbook
 
-Manual ligero para desarrollar aplicaciones pequeñas en equipo con ayuda de IA.
+Sistema de colaboración y desarrollo asistido por IA para equipos que trabajan con especificaciones, sprints y GitHub.
 
 ## Objetivo
 
-Permitir que dos desarrolladores que usan herramientas de IA diferentes colaboren sin que las IA inventen requisitos, dupliquen trabajo o generen cambios incompatibles.
+Ayudar a equipos de desarrollo que utilizan herramientas de IA diferentes a colaborar de forma estructurada, mantener requisitos verificables y evitar cambios incompatibles a medida que evolucionan sus proyectos.
 
-Este repositorio es una plantilla de trabajo, no una aplicación. Para iniciar un proyecto nuevo, cópialo y adapta los documentos a la aplicación concreta.
+Este repositorio es una plantilla de trabajo, no una aplicación. Para iniciar un proyecto nuevo, úsalo como base y adapta la documentación, las especificaciones y los procesos a las necesidades y la complejidad del proyecto.
 
 ## Cómo empezar un proyecto
 
