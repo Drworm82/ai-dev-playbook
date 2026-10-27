@@ -10,7 +10,7 @@ Este repositorio es una plantilla de trabajo, no una aplicación. Para iniciar u
 
 ## Cómo empezar un proyecto
 
-1. Completar `docs/PROJECT_BRIEF.md`.
+1. Completar `docs/PROJECT_BRIEF.md` y usar `prompts/PROJECT_KICKOFF.md` con la IA facilitadora. Revisar y aprobar las propuestas entre ambos antes de implementarlas.
 2. Acordar el lenguaje, las herramientas y cómo ejecutar la aplicación.
 3. Crear o actualizar las especificaciones de la primera funcionalidad en `specs/`.
 4. Crear tareas pequeñas en GitHub Issues y asignar una persona responsable a cada una.
@@ -34,6 +34,8 @@ Si falta información necesaria, debe preguntar o señalar explícitamente el su
 - `AGENTS.md`: reglas para las IA.
 - `docs/PROJECT_BRIEF.md`: descripción y alcance del proyecto concreto.
 - `docs/WORKFLOW.md`: ramas, tareas, revisiones e integración.
+- `docs/TEAM_AGREEMENT.md`: roles, decisiones, desacuerdos y ritmo de colaboración.
+- `prompts/PROJECT_KICKOFF.md`: prompt para que una IA facilite el inicio de cada proyecto.
 - `docs/DEFINITION_OF_DONE.md`: cuándo una tarea se considera terminada.
 - `docs/DECISIONS.md`: registro breve de decisiones relevantes.
 - `specs/FEATURE_TEMPLATE.md`: plantilla para describir funcionalidades.
