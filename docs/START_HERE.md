@@ -2,6 +2,30 @@
 
 Sigue estos pasos cada vez que vayan a iniciar una aplicación nueva usando este playbook.
 
+## Usar GitHub Issues y Projects
+
+No es necesario pagar para empezar. Aprende estas funciones con los recursos oficiales:
+
+- [Curso interactivo: Introduction to GitHub](https://github.com/skills/introduction-to-github) — ramas, commits y pull requests.
+- [Guía rápida de Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/quickstart) — registrar y asignar tareas.
+- [Guía rápida de Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/quickstart-for-projects) — organizar tareas en un tablero.
+- [Centro de aprendizaje de GitHub](https://skills.github.com/) — más ejercicios prácticos.
+
+### Cómo aplicarlo a este playbook
+
+Usa las Issues de este repositorio para registrar mejoras al propio sistema de trabajo. Cuando creen una aplicación a partir de esta plantilla, gestionen las tareas de esa aplicación en el repositorio nuevo, no en el playbook original.
+
+Para cada tarea de desarrollo:
+
+1. Crea una Issue con el objetivo, el contexto y los criterios de aceptación.
+2. Asigna una persona responsable y, si es posible, una revisora.
+3. Añade la Issue al GitHub Project del repositorio de la aplicación.
+4. Usa estados sencillos: **Backlog**, **Ready**, **In progress**, **In review** y **Done**.
+5. Vincula el pull request a la Issue; por ejemplo, escribe Closes #12 en la descripción, sustituyendo el número por el de la Issue.
+6. Cierra la tarea solo cuando el cambio esté revisado, probado e integrado.
+
+Empiecen con un tablero y pocas columnas. No creen campos personalizados ni automatizaciones hasta que tengan una necesidad concreta.
+
 ## Paso 1 — Crear el repositorio de la aplicación
 
 1. Abre el repositorio plantilla `ai-dev-playbook`.
