@@ -26,6 +26,18 @@ Para cada tarea de desarrollo:
 
 Empiecen con un tablero y pocas columnas. No creen campos personalizados ni automatizaciones hasta que tengan una necesidad concreta.
 
+### Configuración recomendada para el repositorio de cada aplicación
+
+Cuando creen el repositorio de su primera aplicación, empiecen con estas tres herramientas:
+
+- **GitHub Issues — registrar cada tarea.** Cada Issue debe incluir el objetivo, el contexto, una persona responsable, criterios de aceptación y cómo probar el resultado. Usen los comentarios para preguntas y acuerdos relacionados con esa tarea.
+- **GitHub Projects — visualizar el trabajo.** Creen un tablero con cinco estados: **Backlog** (ideas o tareas pendientes de priorizar), **Ready** (lista para comenzar), **In progress** (en desarrollo), **In review** (esperando revisión y pruebas) y **Done** (revisada, probada e integrada). Pueden adaptar los nombres a su forma de trabajar.
+- **Pull Requests — revisar e integrar cambios.** La persona responsable sube una rama y abre un pull request hacia `main`; la otra persona revisa el cambio y las pruebas antes de integrarlo. Vinculen el pull request con su Issue, por ejemplo escribiendo `Closes #12` en la descripción.
+
+**Flujo resumido:** Issue → Project (Ready) → rama y desarrollo → Pull Request (In review) → revisión y pruebas → integración en `main` → Done.
+
+Usen estas herramientas en el repositorio de la aplicación que estén desarrollando. Reserven `ai-dev-playbook` para mantener y mejorar las plantillas y reglas comunes. No necesitan configurar automatizaciones ni campos adicionales al principio.
+
 ## Paso 1 — Crear el repositorio de la aplicación
 
 1. Abre el repositorio plantilla `ai-dev-playbook`.
