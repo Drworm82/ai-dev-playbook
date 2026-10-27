@@ -20,6 +20,14 @@ Este repositorio es una plantilla de trabajo, no una aplicación. Para iniciar u
 5. Trabajar en ramas independientes y abrir pull requests.
 6. Probar la aplicación integrada antes de cerrar el sprint.
 
+## Aprender y usar Issues / Projects
+
+- [Curso interactivo de GitHub](https://github.com/skills/introduction-to-github)
+- [Guía oficial de Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/quickstart)
+- [Guía oficial de Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/quickstart-for-projects)
+
+La guía docs/START_HERE.md explica cómo aplicar estas herramientas: Issues para describir y discutir tareas; Projects para visualizar su estado. Usen el repositorio de cada aplicación para gestionar su desarrollo y reserven este playbook para mejorar las plantillas y el método de trabajo.
+
 ## Orden de lectura para una IA
 
 Antes de modificar código, la IA debe leer, en este orden:
