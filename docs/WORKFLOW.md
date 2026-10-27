@@ -10,6 +10,10 @@
 
 ## 2. Ramas
 
+Usa una rama por tarea o funcionalidad independiente, no una única rama por sprint. Un sprint puede incluir varias ramas y pull requests. Cada rama debe partir de `main` actualizado y volver a integrarse mediante pull request.
+
+
+
 Usar `main` como rama estable y ramas breves por tarea:
 
 - `feat/12-task-list`
