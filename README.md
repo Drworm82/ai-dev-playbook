@@ -10,6 +10,9 @@ Este repositorio es una plantilla de trabajo, no una aplicación. Para iniciar u
 
 ## Cómo empezar un proyecto
 
+**Si es tu primera vez, sigue [`docs/START_HERE.md`](docs/START_HERE.md) paso a paso.** Usa [`prompts/PROJECT_KICKOFF.md`](prompts/PROJECT_KICKOFF.md) para definir el proyecto y [`prompts/SPRINT_PLANNING.md`](prompts/SPRINT_PLANNING.md) para organizar funcionalidades, tareas y sprints.
+
+
 1. Completar `docs/PROJECT_BRIEF.md` y usar `prompts/PROJECT_KICKOFF.md` con la IA facilitadora. Revisar y aprobar las propuestas entre ambos antes de implementarlas.
 2. Acordar el lenguaje, las herramientas y cómo ejecutar la aplicación.
 3. Crear o actualizar las especificaciones de la primera funcionalidad en `specs/`.
@@ -34,6 +37,8 @@ Si falta información necesaria, debe preguntar o señalar explícitamente el su
 - `AGENTS.md`: reglas para las IA.
 - `docs/PROJECT_BRIEF.md`: descripción y alcance del proyecto concreto.
 - `docs/WORKFLOW.md`: ramas, tareas, revisiones e integración.
+- `docs/START_HERE.md`: guía paso a paso desde crear el repositorio hasta cerrar el sprint.
+- `prompts/SPRINT_PLANNING.md`: prompt para convertir funcionalidades acordadas en tareas y sprints.
 - `docs/TEAM_AGREEMENT.md`: roles, decisiones, desacuerdos y ritmo de colaboración.
 - `prompts/PROJECT_KICKOFF.md`: prompt para que una IA facilite el inicio de cada proyecto.
 - `docs/DEFINITION_OF_DONE.md`: cuándo una tarea se considera terminada.
