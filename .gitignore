@@ -1,0 +1,22 @@
+# Sistema de archivos ignorados
+
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+*.local
+
+# Dependencias y resultados generados (ajustar según el stack)
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
